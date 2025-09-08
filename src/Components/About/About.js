@@ -1,7 +1,7 @@
 import React from 'react'
 import './About.css'
-import about_img from "../../assets/about.png"
-import play_icon from "../../assets/edusity/play-icon.png"
+import about_img from "../../assets/Lakeside/lkg.jpg"
+import play_icon from "../../assets/edu/play-icon.png"
 
 const About = ({setPlayState}) => {
 
@@ -9,18 +9,29 @@ const About = ({setPlayState}) => {
   return (
     <div className='about'>
         <div className='about-left'>
-            <img src={about_img} alt='' className='about-img'/>
-            <img src={play_icon} alt='' className='play-icon' onClick={()=>{setPlayState(true)}}/>
+        <div className="about-video">
+        <div className="about-video">
+  <iframe
+    className='hero-video'
+    src="https://www.youtube.com/embed/Tu6OR0VGuXU?autoplay=1&mute=1&controls=1&modestbranding=1&rel=0&playsinline=1"
+    title="Lakeside Mini Golf Video"
+    frameBorder="0"
+    allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
+    allowFullScreen
+  ></iframe>
+</div>
+
+</div>
+
         </div>
         <div className='about-right'>
-            <h3> ABOUT CHURCH </h3>
-            <h2> Serving The Community and God</h2>
-            <p>A United Methodist Church is a Christian denomination known for its welcoming, inclusive community, strong commitment to social justice, and emphasis on personal and spiritual growth. The church often has a traditional yet inviting architectural style, featuring a prominent steeple, cross, and simple sanctuary with pews arranged to encourage a sense of togetherness. Worship services typically blend contemporary and traditional elements, incorporating music, prayer, scripture readings, and a sermon aimed at inspiring faith and community engagement.</p>
+            <h3> ABOUT US </h3>
+            <h2> Lakeside Mini Golf</h2>
+            <p>Nestled beside beautiful Lake Gaston, Lakeside Mini Golf offers a fun and scenic escape for friends and families alike. We’re proud to host one of the prettiest mini golf courses you’ll ever play on — complete with lush landscaping, tranquil water features, and challenging holes designed for all ages.
 
-            <p>The United Methodist Church emphasizes <em>faith in action</em>, encouraging members to be involved in outreach and service to those in need, both locally and globally. Key beliefs focus on grace, the love of God for all people, and the transformative power of Jesus Christ.</p>
+              Whether you’re a local or just visiting the area, Lakeside Mini Golf is the perfect way to unwind and enjoy time together. Our well-maintained greens and laid-back vibe make us the go-to spot for unforgettable fun in Henrico, NC.</p>
 
-            <p>Education and fellowship are important, with many churches offering Bible studies, children’s programs, and small groups for deeper connection. This commitment to community, inclusiveness, and compassionate service is central to the Methodist tradition and its approach to Christian life and worship.</p>
-
+            
         </div>
     </div>
   )

@@ -50,6 +50,24 @@
     margin-bottom: 15px;
 }
 
+
+.about-video {
+    width: 100%;
+    max-width: 560px;
+    aspect-ratio: 16 / 9;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  }
+  
+  .about-video iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border: none;
+  }
+  
+
 /* ----- media query ---------- */
 
 @media (max-width: 800px){
@@ -66,4 +84,25 @@
     .about-right{
         flex-basis: 100%;
     }
+    
+   
 }
+
+@media (max-width: 650px) {
+  /* container for your hero section */
+   .hero-video {
+    /* span almost the full width of the viewport */
+    width: 95vw !important;
+    /* keep 16:9 aspect ratio */
+    aspect-ratio: 16/9 !important;
+    /* height will be calculated from the aspect-ratio */
+    height: auto !important;
+    border: none;
+    display: block;
+    margin: 0 auto; /* center it if needed */
+  }
+}
+
+
+
+

@@ -1,22 +1,44 @@
 import React from "react";
 import "./Hero.css";
-import dark_arrow from '../../assets/edusity/dark-arrow.png'
+// import dark_arrow from '../../assets/edu/dark-arrow.png'
 
 const Hero = () => {
   return (
-    <div className="hero container">
-      <div className="hero-text">
-        <h1> Inspiring Faith and Community for a Brighter Tomorrow </h1>
-        <p>
-          Our mission is to nurture faith, strengthen community bonds, and guide
-          individuals on their spiritual journey with compassion, wisdom, and
-          purpose.</p>
-          
-          <button className="btn"> Explore More <img src={dark_arrow} alt=""/> </button>
-        
-      </div>
+    <div className="hero-video-wrapper">
+  <iframe
+  src="https://www.youtube.com/embed/zPXhrdeKLIo?start=19&autoplay=1&mute=1&controls=0&loop=1&playlist=zPXhrdeKLIo&modestbranding=1&showinfo=0&rel=0"
+  frameBorder="0"
+  allow="autoplay; fullscreen"
+  allowFullScreen
+  title="Lakeside Mini Golf Background"
+></iframe>
+
+
+  <div className="hero-overlay">
+    <div className="hero-text">
+      <h1>
+  <span class="lakeside">Lakeside </span>
+  <span class="minigolf"> Mini Golf</span>
+</h1>
+      <p>
+        Come enjoy a day of laughter, friendly competition, and unforgettable
+        memories at our beautifully designed mini golf course — perfect for all ages!
+      </p>
+
+      {/* <p className="hero-hours">
+        Hours<br />
+        Saturday 11:00 AM – 8:00 PM<br />
+        Sunday 12:00 PM – 5:00 PM
+      </p> */}
     </div>
+  </div>
+</div>
+
   );
 };
 
 export default Hero;
+
+
+
+

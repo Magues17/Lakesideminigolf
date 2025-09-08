@@ -1,30 +1,114 @@
-.hero {
+.hero-video-wrapper {
+    position: relative;
     width: 100%;
-    min-height: 100vh;
-    background: linear-gradient(rgba(8, 0, 58, 0.7), rgba(8, 0, 58, 0.7)), url('../../assets/hero.png') no-repeat center center;
-    background-size: cover;
-    /* Ensures the image fills the width */
-    background-position: center top;
-    /* Keeps the image centered */
-    color: #fff;
+    height: 100vh;
+    overflow: hidden;
+  }
+  
+  .hero-video-wrapper iframe {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 177.77vh; /* For 16:9 aspect ratio */
+    height: 100vh;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+    pointer-events: none;
+  }
+  
+  .hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    /*background: rgba(8, 0, 58, 0.6); /* dark overlay */
     display: flex;
-    align-items: center;
     justify-content: center;
-}
-
-.hero-text {
+    align-items: center;
+    z-index: 1;
+    /* color: #C97271; */
+    color: #C84e5c;
+    outline-width: 5px;
+    outline-color: black;
+    outline: auto;
     text-align: center;
+    padding: 2rem;
+    
+    text-shadow:
+    2px 2px 3px #000
+
+,
+ -1px 1px 0 #000
+
+
+,
+    -1px -1px 0 #000
+
+
+,
+    1px -1px 0 #000
+
+
+;
+  }
+  
+  .hero-text {
+    
     max-width: 800px;
-}
-.hero-text h1 {
+  }
+  
+  .hero-text h1 {
+    font-family: 'Enticing_Script.woff2', cursive ;
     font-size: 60px;
     font-weight: 600;
-}
-.hero-text p{
+    
+     
+  
+  
+   
+    
+  }
+  
+  .hero-text p {
+    font-family: 'Zurich', sans-serif;
     max-width: 700px;
     margin: 10px auto 20px;
     line-height: 1.4;
+      
+  
+  }
+  
+  .hero-hours {
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 10px;
+    line-height: 1.6;
+  }
+
+
+  .lakeside {
+  font-family: 'EnticingScript', cursive;
+  letter-spacing: 5px;
+  display: inline-block;
+  font-size: 60px;
+  margin: 0;
+  margin-right: 10px;
+  vertical-align: baseline;
+  position: relative;
 }
+
+.minigolf {
+  font-family: 'AdobeGothicStd', sans-serif;
+  font-size: 16px;
+  display: inline-block;
+  margin-left: 1px;
+  letter-spacing: 1px;
+  vertical-align: baseline;
+  position: relative;
+  bottom: -15px;
+}
+  
 
 /* ----- media query ---------- */
 
@@ -35,15 +119,26 @@
 
 }
 
-@media (max-width: 650px){
-    .hero-text h1{
-        font-size: 30px;
-        max-width: 400px;
-        margin: auto;
-    }
-    .hero-text p{
-        font-size: 14px;
-        margin: 15px auto 30px;
-    }
+@media (max-width: 650px) {
+  .hero-text h1 {
+    font-size: 28px;
+    max-width: 400px;
+    margin: auto;
+    text-align: center;
+  }
 
+  .minigolf {
+    font-size: 14px;
+  }
+
+  /* hide only the intro paragraph, keep the hero-hours <p> */
+  .hero-text p:not(.hero-hours) {
+    display: none;
+  }
+
+  /* style your hours paragraph as before */
+  .hero-text p.hero-hours {
+    font-size: 14px;
+    margin: 15px auto 30px;
+  }
 }

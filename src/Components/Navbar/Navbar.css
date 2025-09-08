@@ -1,80 +1,159 @@
-
-
-
-nav { 
-    width: 100%;
-    /* background: #333; */
-    color: #fff;
-    padding: 8px 0; /* Reduced padding for a thinner navbar */
-    position: fixed;
-    top: 0;
-    left: 0;
+.navbar {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    z-index: 10;
-}
-
-.logo {
-    width: 80px; /* Slightly smaller logo to match the thinner navbar */
-}
-
-nav ul li {
-    display: inline-block;
+    padding: 6px 24px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(8px);
+    z-index: 1000;
+  }
+  
+  .nav-left {
+    flex: 1;
+    display: flex;
+    align-items: center;
+  }
+  
+  .nav-right {
+    flex: -4;
+    display: flex;
+    justify-content: flex-end; /* Push nav links and button to the right */
+    align-items: center;
+  }
+  
+  .menu {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+  }
+  
+  .menu li {
     list-style: none;
-    margin: 0 15px; /* Reduced margin for closer spacing between items */
-    font-size: 16px;
-    letter-spacing: 0.5px; /* Reduces letter spacing */
-}
-
-.dark-nav{
-    background: #212ea0;
-    transition: 0.5s;
-}
-
-.menu-icon{
+  }
+  
+  .menu li a {
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.6);
+  }
+  
+  .btn {
+    background: white;
+    color: black;
+    padding: 8px 24px;
+    border-radius: 40px;
+    font-weight: bold;
+    margin-left: 20px;
+  }
+  
+  
+  .dark-nav {
+    .dark-nav {
+        background: rgba(0, 0, 0, 0.4);
+        backdrop-filter: blur(8px);
+      }
+      
+  }
+  
+  .logo {
+    width: 60px;
+    cursor: pointer;
+    z-index: 1001;
+    margin-left: 30px;
+  }
+  
+  
+  
+  .menu li a {
+    color: white;
+    font-weight: 500;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.7);
+    cursor: pointer;
+    transition: color 0.3s;
+    font-size: 18px;
+    
+  }
+  
+  .menu li a:hover {
+    color: #ffdd57;
+  }
+  
+  .menu-icon {
     display: none;
+  }
+  /* hide on both by default */
+.desktop-only {
+  display: none;
 }
-
-/* ----- media query ---------- */
-
-@media (max-width: 1000px) {
-   .logo{ 
-    width: 75px;
-
-   }
-   
-   nav ul li{
-    margin: 5px 10px;
-   } 
+.mobile-only {
+  display: none;
 }
+/* keep hidden on desktop */
+.menu-icon {
+  display: none;
+}
+@media (max-width: 768px) {
+  /* show hamburger */
+  .menu-icon {
+    display: block;
+    width: 35px;
+    cursor: pointer;
+    z-index: 1001;
+  }
 
-@media (max-width: 840px){
-    nav{
-        padding: 8px 0;
+  /* slide-out panel */
+  .menu {
+    position: fixed;
+    top: 0;
+    right: -240px;
+    width: 145px;
+    height: 45vh;
 
-    }
-    nav ul{
-        position: fixed;
-        top: 0;
-        right: 0;
-        bottom: 0;
-        background: #212ea0;
-        z-index: -1;
-        width: 215px;
-        padding-top: 70px;
-        transition: 0.5s;
-    }
-    nav ul li{
-        display: block;
-        margin: 25px 40px;
-    }
-    .menu-icon{
-        display: block;
-        width: 30px;
-        cursor: pointer;
-    }
-    .hide-mobile-menu{
-        right: -215px;
-    }
+    /* center everything */
+    display: flex;
+    flex-direction: column;
+    align-items: center;      /* <-- center horizontally */
+    justify-content: start;
+
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(16px);
+    transition: right 0.3s ease;
+    padding-top: 100px;
+  }
+  .menu.open {
+    right: 0;
+  }
+
+  /* menu items all full-width and text centered */
+  .menu li {
+    width: 100%;
+    margin-bottom: 10px;
+    list-style: none;
+    text-align: center;      /* <-- center the link text */
+  }
+  .menu li a {
+    display: inline-block;
+    width: 100%;
+  }
+
+  /* hide desktop button, show mobile one */
+  .desktop-only {
+    display: none;
+  }
+  .mobile-only {
+    display: block;
+    width: 100%;
+  }
+  .mobile-only .btn {
+    display: inline-block;
+    width: 80%;              /* or 100% if you like */
+    margin: 0 auto;          /* center the white button */
+    padding: 12px 0;
+    text-align: center;
+  }
 }

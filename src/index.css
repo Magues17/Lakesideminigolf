@@ -44,12 +44,46 @@ a{
   width: 20px;
   margin-left: 10px;
 }
+#root {
+  padding-bottom: 100px; /* adjust to match floating bar height */
+}
 
 
 .btn.dark-btn{
 background: #212ea0;
 color: white
 }
+
+.split-panel {
+  display: flex;
+  gap: 64px;                /* space between panels */
+  align-items: center;  /* align tops */
+  flex-wrap: wrap;          /* stack on mobile */
+  margin: 60px auto;
+  max-width: 1200px;
+}
+
+.panel {
+  flex: 1 1 0;              /* grow/shrink equally */
+  min-width: 320px;         /* prevent squashing too small */
+}
+
+/* Optional: make each child fill its panel */
+.fade-slider-container,
+.booking-container {
+  width: 100%;
+}
+
+
+@font-face {
+  font-family: 'EnticingScript';
+  src: url('/src/assets/Lakeside/Enticing_Script.woff2') format('woff2'),
+       url('/src/assets/Lakeside/Enticing_Script.woff2') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
 
 /* ----- media query ---------- */
 
@@ -62,3 +96,4 @@ color: white
     padding: 14px 22px;
   }
 }
+

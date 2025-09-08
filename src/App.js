@@ -1,38 +1,52 @@
-import React, { useState } from "react";
-import Navbar from "./Components/Navbar/Navbar";
-import Hero from "./Components/Hero/Hero";
-import Programs from "./Components/Programs/Programs";
-import Title from "./Components/Title/Title"
-import About from "./Components/About/About";
-import Church from "./Components/Church/Church";
-import Testimonials from "./Components/Testimonials/Testimonials";
-import Contact from "./Components/Contact/Contact";
-import Footer from "./Components/Footer/Footer";
-import VideoPlayer from "./Components/VideoPlayer/VideoPlayer";
+// App.js
+import { Element } from 'react-scroll'
+import Navbar from './Components/Navbar/Navbar'
+import Hero from './Components/Hero/Hero'
+import Snowcones from './Components/Snow/snowcones'
+import Title from './Components/Title/Title'
+import CoverFlowCarousel from './Components/Carousel/CoverFlowCarousel'
+import Booking from './Components/Booking/booking'
+import About from './Components/About/About'
+import Contact from './Components/Contact/Contact'
+import FloatingBar from './Components/FloatingBar/FloatingBar'
+import Footer from './Components/Footer/Footer'
+import Terms from './Components/Policy/Terms'
 
-const App = () => {
+const App = () => (
+  <>
+    <Navbar />
 
-  const [playState, setPlayState] = useState(false);
-
-  return (
-    <div>
-      <Navbar />
+    <Element name="hero">
       <Hero />
-      <div className="container">
-        <Title subTitle="our PROGRAM" title="What We Offer"/>
-        <Programs />
-        <About setPlayState={setPlayState}/>
-        <Title subTitle="Gallery" title="Church Photos"/>
-        <Church />
-        <Title subTitle="TESTIMONIALS" title="What Community Says"/>
-        <Testimonials />
-        <Title subTitle="Contact Us" title="Get in Touch"/>
-        <Contact />
-        <Footer />
-      </div>
-      <VideoPlayer playState={playState} setPlayState={setPlayState} />
-    </div>
-  );
-};
+    </Element>
 
-export default App;
+    <Element name="snowcones">
+      <Snowcones />
+    </Element>
+
+    <Element name="gallery">
+      <Title subTitle="" title="Gallery & Special Events" />
+      <div className="split-panel">
+        <div className="panel panel--left">
+          <CoverFlowCarousel />
+        </div>
+        <div className="panel panel--right">
+          <Booking />
+        </div>
+      </div>
+    </Element>
+
+    <Element name="about">
+      <About />
+    </Element>
+
+    <Element name="contact">
+      <Contact />
+    </Element>
+      
+    <FloatingBar />
+    
+    <Footer />
+  </>
+)
+export default App

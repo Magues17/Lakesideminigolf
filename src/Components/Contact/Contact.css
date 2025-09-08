@@ -59,6 +59,60 @@
     margin: 20px 0;
 }
 
+/* make iframe keep a 16:9 aspect ratio */
+.map-responsive {
+  position: relative;
+  padding-bottom: 56.25%; /* 16:9 aspect */
+  height: 0;
+  overflow: hidden;
+}
+
+.map-responsive iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* existing .contact and .contact-col rules stay the same */
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;       /* allow center block to span full width */
+  justify-content: space-between;
+  gap: 2rem;
+  margin: 80px auto;
+  max-width: 90%;
+}
+
+/* This new rule makes the center div span 100% and center its text */
+.contact-center {
+  flex: 1 1 100%;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.contact-center h3 {
+   font-weight: 600;
+    font-weight: 16px;
+    color: #212ea0;
+}
+
+/* On small screens, stack everything */
+@media (max-width: 700px) {
+  .contact {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .contact-center {
+    order: 1;       /* you can reorder if you want it in a different spot */
+    margin-bottom: 2rem;
+  }
+}
+
+
 
 /* ----- media query ---------- */
 

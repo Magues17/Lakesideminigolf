@@ -4,7 +4,8 @@
     font-size: 15px;
     font-weight: 600;
     text-transform: uppercase;
-    margin: 70px 0 30px;
+    margin: -50px 0 -20px;
+    align-items: center;
 
 
 }
@@ -12,6 +13,13 @@
 .title h2{
     font-size: 32px;
     color: #000f38;
-    margin-top: 5px;
+    margin-top: -50px;
     text-transform: none;
+}
+
+.about h3{
+    font-weight: 600;
+    font-weight: 16px;
+    color: #212ea0;
+
 }

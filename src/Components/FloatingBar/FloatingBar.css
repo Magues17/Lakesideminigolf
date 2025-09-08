@@ -1,0 +1,218 @@
+@font-face {
+  font-family: 'Zurich';
+  src: url('../../assets/Lakeside/ZurichBT.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+.floating-bar {
+  position: fixed;
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(20, 20, 20, 0.95);
+  color: #fff;
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+  font-family: sans-serif;
+  z-index: 500;
+}
+
+/* Location Block */
+.floating-bar__location {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+  font-family: 'Zurich', sans-serif;
+}
+
+.location-header {
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.location-name {
+  margin-right: 0.6rem;
+  font-family: 'Zurich', sans-serif;
+}
+
+.location-details .address,
+.location-details .phone {
+  font-size: 0.85rem;
+  line-height: 1.3;
+  font-family: 'Zurich', sans-serif;
+}
+
+/* Schedule Block */
+.floating-bar__schedule {
+  text-align: center;
+}
+
+.day-tabs {
+  display: flex;
+  gap: 0.6rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 0.4rem;
+}
+
+.day-tabs li {
+  padding: 0.2rem 0.4rem;
+  cursor: pointer;
+  border-radius: 4px;
+  color: #ccc;
+}
+
+.day-tabs li.active {
+  background: #fff;
+  color: #111;
+  font-weight: 600;
+}
+
+.hours {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* Actions Block */
+.floating-bar__actions {
+  position: relative; /* for powered-by positioning */
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Social Icons */
+.social-icons {
+  display: flex;
+  gap: 0.5rem;
+}
+.social-icons img {
+  width: 24px;
+  height: 24px;
+  filter: invert(100%);
+  cursor: pointer;
+  transition: filter .2s;
+}
+.social-icons img:hover {
+  filter: invert(75%);
+}
+
+/* The Experience link */
+.action-link {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+.action-link:hover {
+  text-decoration: underline;
+}
+
+/* Contact Us button */
+.action-btn {
+  background: #a6ff00;
+  color: #111;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.action-btn:hover {
+  background: #c1ff4d;
+}
+
+/* Powered by link */
+.powered-by {
+  position: absolute;
+  bottom: -1.2rem;  /* adjust vertical spacing */
+  right: 3rem;      /* adjust horizontal offset */
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.6);
+  white-space: nowrap;
+}
+.powered-by a {
+  color: rgba(255,255,255,0.8);
+  text-decoration: underline;
+}
+.powered-by a:hover {
+  color: #fff;
+}
+@media (max-width: 768px) {
+  /* hide location/address/phone + “The Experience” */
+  .floating-bar__location,
+  .action-link {
+    display: none;
+  }
+
+  /* overall bar: much thinner */
+  .floating-bar {
+    flex-direction: column;
+    align-items: center;
+    padding: 0.3rem 0.8rem;
+    gap: 1rem;
+    left: 8px;
+    right: 8px;
+    bottom: 8px;
+    border-radius: 8px;
+  }
+
+  /* schedule stays first, but shrink tabs */
+  .floating-bar__schedule {
+    order: 2;
+  }
+  .day-tabs {
+    margin-bottom: 0.2rem;
+  }
+  .day-tabs li {
+    padding: 0.1rem 0.2rem;
+    font-size: 0.75rem;
+  }
+  .hours {
+    font-size: 0.9rem;
+    margin-bottom: 0.2rem;
+  }
+
+  /* actions row: social icons left, contact right */
+  .floating-bar__actions {
+    order: 2;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: flex-start;
+    margin-block-end: auto;
+    justify-items: right;
+    width: 100%;
+  }
+  .social-icons img {
+    width: 20px;
+    height: 20px;
+  }
+
+  /* shrink Contact button */
+  .action-btn {
+    display: flex;
+    
+    padding: 0.3rem 0.6rem;
+    font-size: .85rem;
+  }
+
+  /* powered-by below button, right-aligned */
+  .powered-by {
+    display: flex;
+    flex-direction: row;
+    position: static;
+    order: 2;
+    margin-top: .85rem;
+    margin-right: auto;
+    font-size: 0.6rem;
+    opacity: 0.7;
+    text-align: right;
+  }
+}
