@@ -11,9 +11,9 @@ const hoursByDay = {
   Tue: 'Closed',
   Wed: 'Closed',
   Thu: 'Closed',
-  Fri: '4 PM - 9 PM',
-  Sat: '11 AM - 9 PM',
-  Sun: '11 AM - 8 PM'
+  Fri: 'Closed',
+  Sat: '11AM - 8PM',
+  Sun: '12PM - 5PM'
 }
 
 export default function FloatingBar() {

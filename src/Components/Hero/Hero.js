@@ -21,8 +21,7 @@ const Hero = () => {
   <span class="minigolf"> Mini Golf</span>
 </h1>
       <p>
-        Come enjoy a day of laughter, friendly competition, and unforgettable
-        memories at our beautifully designed mini golf course — perfect for all ages!
+        Open Weekends!
       </p>
 
       {/* <p className="hero-hours">
