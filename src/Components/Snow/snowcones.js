@@ -4,7 +4,7 @@ import React from 'react';
 import "../Snow/snowcones.css" // Create this CSS file for custom styling
 import snowconeMenu from '../../assets/Lakeside/newsnow.jpg';
 
-const snowcones = () => {
+const Snowcones = () => {
   return (
     <div className="snowcones-page">
       <h1 className="snowcones-title">Lakeside Sno</h1>
@@ -25,4 +25,4 @@ const snowcones = () => {
   );
 };
 
-export default snowcones;
+export default Snowcones;

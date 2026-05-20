@@ -5,7 +5,6 @@ import fbIcon from '../../assets/Lakeside/facebook.png'
 import instaIcon from '../../assets/Lakeside/instagram.png'
 
 const daysOfWeek = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat']
-const jsDayNameMap = { 0:'Sun',1:'Mon',2:'Tue',3:'Wed',4:'Thu',5:'Fri',6:'Sat' }
 const hoursByDay = {
   Mon: 'Closed',
   Tue: 'Closed',
@@ -17,7 +16,7 @@ const hoursByDay = {
 }
 
 export default function FloatingBar() {
-  const todayName = jsDayNameMap[new Date().getDay()]
+  const todayName = daysOfWeek[new Date().getDay()]
   const [selectedDay, setSelectedDay] = useState(todayName)
   const activeIndex = daysOfWeek.indexOf(selectedDay)
 

@@ -53,11 +53,8 @@
   
   
   .dark-nav {
-    .dark-nav {
-        background: rgba(0, 0, 0, 0.4);
-        backdrop-filter: blur(8px);
-      }
-      
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(8px);
   }
   
   .logo {
@@ -86,14 +83,13 @@
   .menu-icon {
     display: none;
   }
-  /* hide on both by default */
+  /* desktop: show contact button, hide hamburger and mobile-only items */
 .desktop-only {
-  display: none;
+  display: inline-flex;
 }
 .mobile-only {
   display: none;
 }
-/* keep hidden on desktop */
 .menu-icon {
   display: none;
 }

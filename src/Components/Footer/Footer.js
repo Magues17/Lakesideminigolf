@@ -9,7 +9,7 @@ const Footer = () => {
 
   return (
     <div className='footer'>
-      <p>© 2024 4klabs. All Rights Reserved.</p>
+      <p>© 2026 4klabs. All Rights Reserved.</p>
       <ul>
         <li>
           <button onClick={() => setIsTermsOpen(true)} className="link-button">

@@ -12,7 +12,7 @@ import course4 from "../../assets/Lakeside/course4.jpg";
 import course5 from "../../assets/Lakeside/flag.jpg";
 
 const slides = [
-  { img: course1, title: "PARTIES!", desc: "Inquir about our Party Packages" },
+  { img: course1, title: "PARTIES!", desc: "Inquire about our Party Packages" },
   { img: course2, title: "MINI GOLF", desc: "Each hole has its own surprises." },
   { img: course3, title: "FAMILY FUN", desc: "Capture moments with loved ones." },
   { img: course4, title: "CHALLENGE MODE", desc: "Compete for Top Score and pride." },

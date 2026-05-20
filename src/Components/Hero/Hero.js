@@ -17,8 +17,8 @@ const Hero = () => {
   <div className="hero-overlay">
     <div className="hero-text">
       <h1>
-  <span class="lakeside">Lakeside </span>
-  <span class="minigolf"> Mini Golf</span>
+  <span className="lakeside">Lakeside </span>
+  <span className="minigolf"> Mini Golf</span>
 </h1>
       <p>
         Open Weekends!

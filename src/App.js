@@ -10,7 +10,6 @@ import About from './Components/About/About'
 import Contact from './Components/Contact/Contact'
 import FloatingBar from './Components/FloatingBar/FloatingBar'
 import Footer from './Components/Footer/Footer'
-import Terms from './Components/Policy/Terms'
 
 const App = () => (
   <>

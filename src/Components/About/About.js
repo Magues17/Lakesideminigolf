@@ -1,9 +1,6 @@
 import React from 'react'
 import './About.css'
-import about_img from "../../assets/Lakeside/lkg.jpg"
-import play_icon from "../../assets/edu/play-icon.png"
-
-const About = ({setPlayState}) => {
+const About = () => {
 
 
   return (
