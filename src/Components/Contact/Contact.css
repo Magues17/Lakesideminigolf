@@ -1,6 +1,7 @@
 .contact{
-    margin: 80px auto;
-    max-width: 90%;
+    margin: 0 auto;
+    padding: 60px 5%;
+    max-width: 1200px;
     display: flex;
     align-content: center;
     justify-content: space-between;
@@ -80,11 +81,9 @@
 
 .contact {
   display: flex;
-  flex-wrap: wrap;       /* allow center block to span full width */
+  flex-wrap: wrap;
   justify-content: space-between;
   gap: 2rem;
-  margin: 80px auto;
-  max-width: 90%;
 }
 
 /* This new rule makes the center div span 100% and center its text */

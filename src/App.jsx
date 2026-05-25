@@ -1,8 +1,7 @@
-// App.js
 import { Element } from 'react-scroll'
 import Navbar from './Components/Navbar/Navbar'
 import Hero from './Components/Hero/Hero'
-import Snowcones from './Components/Snow/snowcones'
+import Snowcones from './Components/Snow/Snowcones'
 import Title from './Components/Title/Title'
 import CoverFlowCarousel from './Components/Carousel/CoverFlowCarousel'
 import Booking from './Components/Booking/booking'
@@ -36,15 +35,19 @@ const App = () => (
     </Element>
 
     <Element name="about">
-      <About />
+      <div className="section-about">
+        <About />
+      </div>
     </Element>
 
     <Element name="contact">
-      <Contact />
+      <div className="section-contact">
+        <Contact />
+      </div>
     </Element>
-      
+
     <FloatingBar />
-    
+
     <Footer />
   </>
 )

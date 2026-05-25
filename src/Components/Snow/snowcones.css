@@ -1,8 +1,7 @@
 .snowcones-page {
-    padding: 75px 20px 40px; /* Pushes content below fixed navbar */
-    /* background-color: #fff; */
+    padding: 80px 20px 60px;
     text-align: center;
-    min-height: 100vh;
+    background: #fff;
   }
   
   .snowcones-title {

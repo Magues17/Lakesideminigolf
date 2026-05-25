@@ -23,9 +23,6 @@
 
   
   
-  .event-form-container:hover {
-    transform: scale(1.01);
-  }
   
   .event-form-container h2 {
     color: #002366;

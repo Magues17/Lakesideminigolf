@@ -56,11 +56,12 @@ color: white
 
 .split-panel {
   display: flex;
-  gap: 64px;                /* space between panels */
-  align-items: center;  /* align tops */
-  flex-wrap: wrap;          /* stack on mobile */
-  margin: 60px auto;
+  gap: 48px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  margin: 40px auto 80px;
   max-width: 1200px;
+  padding: 0 5%;
 }
 
 .panel {
@@ -77,12 +78,20 @@ color: white
 
 @font-face {
   font-family: 'EnticingScript';
-  src: url('/src/assets/Lakeside/Enticing_Script.woff2') format('woff2');
+  src: url('./assets/Lakeside/Enticing_Script.woff2') format('woff2');
   font-weight: normal;
   font-style: normal;
 }
 
 
+
+/* Section backgrounds */
+.section-about {
+  background: #fff;
+}
+.section-contact {
+  background: #f0f4ff;
+}
 
 /* ----- media query ---------- */
 

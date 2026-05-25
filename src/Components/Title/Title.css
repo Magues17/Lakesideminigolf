@@ -1,25 +1,16 @@
-.title{
+.title {
     text-align: center;
     color: #212ea0;
     font-size: 15px;
     font-weight: 600;
     text-transform: uppercase;
-    margin: -50px 0 -20px;
-    align-items: center;
-
-
+    padding: 60px 0 8px;
 }
 
-.title h2{
+.title h3 {
     font-size: 32px;
     color: #000f38;
-    margin-top: -50px;
+    font-weight: 700;
     text-transform: none;
-}
-
-.about h3{
-    font-weight: 600;
-    font-weight: 16px;
-    color: #212ea0;
-
+    margin-top: 6px;
 }
