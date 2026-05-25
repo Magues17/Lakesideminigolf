@@ -1,12 +1,23 @@
 /* CoverFlowCarousel.css */
 .fade-slider-container {
   width: 100%;
-  
-  max-width: 1200px;
-  margin: 0 auto;
+  flex: 1;
   position: relative;
+}
 
-  
+/* Fill the full panel height — override slick's content-based sizing */
+.fade-slider-container,
+.fade-slider-container .slick-slider,
+.fade-slider-container .slick-list,
+.fade-slider-container .slick-track {
+  height: 100%;
+}
+
+.fade-slider-container .slick-slide,
+.fade-slider-container .slick-slide > div,
+.fade-slider-container .fade-slide {
+  display: block !important;
+  height: 100%;
 }
 
 .fade-slider .slick-slide {
@@ -16,7 +27,7 @@
 .fade-card {
   position: relative;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: 100%;
   overflow: hidden;
   border-radius: 16px;
 }

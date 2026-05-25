@@ -15,12 +15,9 @@ const Snowcones = () => {
       </div>
 
       <p className="snowcones-note">
-        All prices include tax. Choose up to <strong>2 flavors per sno ball</strong>. 
-        <br />
+        All prices include tax. Choose up to <strong>2 flavors per sno ball</strong>.{' '}
         *Sugar-free options available.
       </p>
-      <br />
-      <br />
     </div>
   );
 };

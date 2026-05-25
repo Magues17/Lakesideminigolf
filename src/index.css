@@ -57,11 +57,16 @@ color: white
 .split-panel {
   display: flex;
   gap: 48px;
-  align-items: flex-start;
+  align-items: stretch;
   flex-wrap: wrap;
   margin: 40px auto 80px;
   max-width: 1200px;
   padding: 0 5%;
+}
+
+.panel--left {
+  display: flex;
+  flex-direction: column;
 }
 
 .panel {
