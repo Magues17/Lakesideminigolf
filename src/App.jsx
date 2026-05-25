@@ -23,13 +23,15 @@ const App = () => (
     </Element>
 
     <Element name="gallery">
-      <Title subTitle="" title="Gallery & Special Events" />
-      <div className="split-panel">
-        <div className="panel panel--left">
-          <CoverFlowCarousel />
-        </div>
-        <div className="panel panel--right">
-          <Booking />
+      <div className="section-gallery">
+        <Title subTitle="" title="Gallery & Special Events" />
+        <div className="split-panel">
+          <div className="panel panel--left">
+            <CoverFlowCarousel />
+          </div>
+          <div className="panel panel--right">
+            <Booking />
+          </div>
         </div>
       </div>
     </Element>

@@ -8,8 +8,7 @@
 
 }
 body{
-  background: #f5f5f5;
-
+  background: #f5f0e8;
 }
 a{
   text-decoration: none;
@@ -90,12 +89,15 @@ color: white
 
 
 
-/* Section backgrounds */
+/* Section backgrounds — warm & natural palette */
+.section-gallery {
+  background: #eef4ee;
+}
 .section-about {
-  background: #fff;
+  background: #f5f0e8;
 }
 .section-contact {
-  background: #f0f4ff;
+  background: #dceee8;
 }
 
 /* ----- media query ---------- */
