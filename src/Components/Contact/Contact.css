@@ -66,6 +66,7 @@
   padding-bottom: 56.25%; /* 16:9 aspect */
   height: 0;
   overflow: hidden;
+  border-radius: 18px;
 }
 
 .map-responsive iframe {
@@ -75,6 +76,54 @@
   width: 100%;
   height: 100%;
   border: 0;
+}
+
+/* "Get Directions" overlay — floats over the bottom of the map */
+.get-directions-btn {
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.7rem 1.4rem;
+  background: #fff;
+  color: #0b2d4d;
+  font-weight: 800;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border-radius: 999px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+@media (hover: hover) {
+  .get-directions-btn:hover {
+    background: #f5e7bf;
+    transform: translateX(-50%) translateY(-1px);
+  }
+}
+
+/* Mobile: taller map + full-width directions button below it */
+@media (max-width: 768px) {
+  .map-responsive {
+    padding-bottom: 0;
+    height: 360px;
+  }
+  .get-directions-btn {
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+    transform: none;
+    width: auto;
+  }
+  @media (hover: hover) {
+    .get-directions-btn:hover {
+      transform: translateY(-1px);
+    }
+  }
 }
 
 /* existing .contact and .contact-col rules stay the same */
@@ -100,7 +149,7 @@
 }
 
 /* On small screens, stack everything */
-@media (max-width: 700px) {
+@media (max-width: 768px) {
   .contact {
     flex-direction: column;
     gap: 1.5rem;
@@ -115,7 +164,7 @@
 
 /* ----- media query ---------- */
 
-@media (max-width: 700px){
+@media (max-width: 768px){
     .contact{
         display: block;
 

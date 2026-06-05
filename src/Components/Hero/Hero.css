@@ -15,6 +15,7 @@
     z-index: 0;
     pointer-events: none;
   }
+
   
   .hero-overlay {
     position: absolute;
@@ -29,9 +30,6 @@
     z-index: 1;
     /* color: #C97271; */
     color: #C84e5c;
-    outline-width: 5px;
-    outline-color: black;
-    outline: auto;
     text-align: center;
     padding: 2rem;
     
@@ -54,8 +52,35 @@
   }
   
   .hero-text {
-    
+
     max-width: 800px;
+  }
+
+  .hero-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: min(260px, 60vw);
+    margin: -2px auto 2px;
+    color: #46d5d1;
+  }
+
+  .hero-divider__line {
+    flex: 1;
+    height: 1.5px;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(70, 213, 209, 0.85),
+      transparent
+    );
+  }
+
+  .hero-divider__wave {
+    width: 48px;
+    height: 12px;
+    flex: 0 0 auto;
   }
   
   .hero-text h1 {
@@ -73,11 +98,10 @@
   .hero-text p {
     font-family: 'Zurich', sans-serif;
     max-width: 700px;
-    margin: 10px auto 20px;
+    margin: 0 auto 20px;
     line-height: 1.4;
-      
-  
   }
+
   
   .hero-hours {
     font-size: 30px;
@@ -112,33 +136,38 @@
 
 /* ----- media query ---------- */
 
-@media (max-width: 850px){
-    .hero-text h1{
-        font-size: 40px;
-    }
+@media (max-width: 768px) {
+  .hero-text h1 {
+    font-size: 40px;
+  }
 
+  /* drop the decorative divider on small screens — too fragile, takes vertical space */
+  .hero-divider {
+    display: none;
+  }
 }
 
-@media (max-width: 650px) {
+@media (max-width: 480px) {
   .hero-text h1 {
-    font-size: 28px;
+    font-size: 32px;
     max-width: 400px;
-    margin: auto;
+    margin: 0 auto;
     text-align: center;
   }
 
+  .lakeside {
+    font-size: 44px;
+    letter-spacing: 3px;
+    margin-right: 6px;
+  }
+
   .minigolf {
-    font-size: 14px;
+    font-size: 13px;
+    bottom: -10px;
   }
 
-  /* hide only the intro paragraph, keep the hero-hours <p> */
-  .hero-text p:not(.hero-hours) {
-    display: none;
-  }
-
-  /* style your hours paragraph as before */
-  .hero-text p.hero-hours {
+  .hero-tagline {
     font-size: 14px;
-    margin: 15px auto 30px;
+    margin: 8px auto 16px;
   }
 }

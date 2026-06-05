@@ -1,5 +1,5 @@
 .about{
-    margin: 60px auto;
+    margin: 40px auto 56px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -70,7 +70,7 @@
 
 /* ----- media query ---------- */
 
-@media (max-width: 800px){
+@media (max-width: 768px){
     .about{
         flex-direction: column;
 
@@ -88,7 +88,7 @@
    
 }
 
-@media (max-width: 650px) {
+@media (max-width: 480px) {
   /* container for your hero section */
    .hero-video {
     /* span almost the full width of the viewport */

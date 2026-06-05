@@ -1,6 +1,5 @@
 import React from "react";
 import "./Hero.css";
-// import dark_arrow from '../../assets/edu/dark-arrow.png'
 
 const Hero = () => {
   return (
@@ -13,22 +12,34 @@ const Hero = () => {
   title="Lakeside Mini Golf Background"
 ></iframe>
 
-
   <div className="hero-overlay">
     <div className="hero-text">
       <h1>
   <span className="lakeside">Lakeside </span>
   <span className="minigolf"> Mini Golf</span>
 </h1>
-      <p>
-        Open Weekends!
-      </p>
 
-      {/* <p className="hero-hours">
-        Hours<br />
-        Saturday 11:00 AM – 8:00 PM<br />
-        Sunday 12:00 PM – 5:00 PM
-      </p> */}
+      <div className="hero-divider" aria-hidden="true">
+        <span className="hero-divider__line" />
+        <svg
+          className="hero-divider__wave"
+          viewBox="0 0 80 16"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M2 8 C10 1, 18 15, 26 8 S42 1, 50 8 S66 15, 78 8"
+            stroke="currentColor"
+            strokeWidth="3"
+            strokeLinecap="round"
+          />
+        </svg>
+        <span className="hero-divider__line" />
+      </div>
+
+      <p className="hero-tagline">
+        New Summer Hours!!
+      </p>
     </div>
   </div>
 </div>

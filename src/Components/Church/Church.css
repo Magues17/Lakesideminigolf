@@ -9,7 +9,7 @@
 
 /* ----- media query ---------- */
 
-@media (max-width: 800px){
+@media (max-width: 768px){
     .gallery{
         flex-wrap: wrap;
 

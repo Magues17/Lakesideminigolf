@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import './FloatingBar.css'
+import { useScrollDirection } from '../../hooks/useScrollDirection'
 
 import fbIcon from '../../assets/Lakeside/facebook.png'
 import instaIcon from '../../assets/Lakeside/instagram.png'
@@ -8,20 +9,37 @@ const daysOfWeek = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat']
 const hoursByDay = {
   Mon: 'Closed',
   Tue: 'Closed',
-  Wed: 'Closed',
-  Thu: 'Closed',
-  Fri: 'Closed',
-  Sat: '11AM - 8PM',
-  Sun: '12PM - 5PM'
+  Wed: '11AM - 9PM',
+  Thu: '11AM - 9PM',
+  Fri: '11AM - 10PM',
+  Sat: '11AM - 10PM',
+  Sun: '11AM - 8PM'
 }
 
 export default function FloatingBar() {
   const todayName = daysOfWeek[new Date().getDay()]
   const [selectedDay, setSelectedDay] = useState(todayName)
+  const [dismissed, setDismissed] = useState(false)
+  const scrollDirection = useScrollDirection()
   const activeIndex = daysOfWeek.indexOf(selectedDay)
 
+  // Dismiss applies to this page-view only — a refresh brings the bar back.
+  const handleDismiss = () => {
+    setDismissed(true)
+  }
+
+  const hidden = dismissed || scrollDirection === 'down'
+
   return (
-    <div className="floating-bar">
+    <div className={`floating-bar ${hidden ? 'floating-bar--hidden' : ''}`}>
+      <button
+        type="button"
+        className="floating-bar__close"
+        aria-label="Hide visit bar"
+        onClick={handleDismiss}
+      >
+        ×
+      </button>
       {/* Location Block */}
       <div className="floating-bar__location">
         <div className="location-header">
@@ -31,6 +49,11 @@ export default function FloatingBar() {
           <div className="address">3358 River Rd, Henrico, NC 27842</div>
           <div className="phone">(252) 270-5233</div>
         </div>
+      </div>
+
+      {/* Divider */}
+      <div className="bar-divider-slot" aria-hidden="true">
+        <div className="bar-divider" />
       </div>
 
       {/* Schedule Block */}
@@ -46,7 +69,15 @@ export default function FloatingBar() {
             </li>
           ))}
         </ul>
-        <div className="hours">{hoursByDay[selectedDay]}</div>
+        <div className="hours-block">
+          <div className="hours-label">Today&apos;s Hours</div>
+          <div className="hours">{hoursByDay[selectedDay]}</div>
+        </div>
+      </div>
+
+      {/* Divider */}
+      <div className="bar-divider-slot" aria-hidden="true">
+        <div className="bar-divider" />
       </div>
 
       {/* Actions Block */}
@@ -76,6 +107,7 @@ export default function FloatingBar() {
 
         {/* Contact Us button */}
         <a
+          className="cta-link"
           href={
             'mailto:lakesideminigolf@gmail.com'
             + '?subject=' + encodeURIComponent('Inquiry from Website')
@@ -83,20 +115,9 @@ export default function FloatingBar() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          <button className="action-btn">Contact Us →</button>
+          <button className="action-btn">Plan Your Visit →</button>
         </a>
 
-        {/* Powered by */}
-        <div className="powered-by">
-          powered by&nbsp;{' '}
-          <a
-            href="https://4klabs.net"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            4K Labs
-          </a>
-        </div>
       </div>
     </div>
   )

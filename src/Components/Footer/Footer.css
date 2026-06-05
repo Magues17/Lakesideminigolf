@@ -43,7 +43,7 @@ html, body {
 
 /* ----- media query ---------- */
 
-@media (max-width: 600px){
+@media (max-width: 480px){
     .footer{
         display: block;
         text-align: center;

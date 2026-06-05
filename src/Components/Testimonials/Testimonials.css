@@ -74,7 +74,7 @@
 
 /* ----- media query ---------- */
 
-@media (max-width: 800px){
+@media (max-width: 768px){
     .testimonials{
         padding: 0 40px;
 
@@ -97,7 +97,7 @@
     }
 }
 
-@media (max-width: 600px){
+@media (max-width: 480px){
     .user-info{
         display: block;
         margin-bottom: 10px;

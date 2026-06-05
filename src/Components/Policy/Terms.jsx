@@ -19,7 +19,7 @@ const Terms = ({ section }) => {
 
     <div className="terms-container" >
       <h1>Terms and Conditions (ToS)</h1>
-      <p><strong>Last updated:</strong> July 24, 2025</p>
+      <p><strong>Last updated:</strong> June 3, 2026</p>
 
       <h2>Interpretation and Definitions</h2>
       <h3>Definitions</h3>
@@ -32,7 +32,7 @@ const Terms = ({ section }) => {
 
       <h3>Acknowledgment</h3>
       <p>
-        These Terms constitute an agreement between You and Lakeside Minigolf. The website is built and hosted by 4K Labs. By using the Service, you agree to these Terms. If not, please discontinue use. You must be over 18 to use the Service.
+        These Terms constitute an agreement between You and Lakeside Minigolf. The website is developed and maintained by 4K Labs and hosted on Hostinger. By using the Service, you agree to these Terms. If not, please discontinue use. You must be at least 13 years old to use the Service.
       </p>
 
       <h3>Ownership of Content and Trademarks</h3>
@@ -55,6 +55,11 @@ const Terms = ({ section }) => {
         The Service is provided without warranties of any kind. We make no guarantees of uptime or performance.
       </p>
 
+      <h3>Governing Law</h3>
+      <p>
+        These Terms shall be governed by and construed in accordance with the laws of the State of North Carolina, United States, without regard to its conflict of law provisions. Any disputes arising under these Terms shall be resolved in the state or federal courts located in North Carolina.
+      </p>
+
       <h3>Changes to These Terms</h3>
       <p>
         We reserve the right to modify these Terms. Updates will appear on this page.
@@ -67,21 +72,22 @@ const Terms = ({ section }) => {
 
       <h1 ref={privacyRef}>Privacy Policy</h1>
 
-      <p><strong>Last updated:</strong> July 24, 2025</p>
+      <p><strong>Last updated:</strong> June 3, 2026</p>
 
       <h3>Who We Are</h3>
       <ul>
         <li><strong>Business:</strong> Lakeside Minigolf</li>
         <li><strong>Address:</strong> 3358 River Rd, Henrico, NC 27842</li>
         <li><strong>Website:</strong> <a href="https://www.lakesideminigolf.com" target="_blank" rel="noopener noreferrer">https://www.lakesideminigolf.com</a></li>
-        <li><strong>Hosting:</strong> 4K Labs, Tarboro, NC</li>
+        <li><strong>Hosting:</strong> Hostinger</li>
+        <li><strong>Site developer:</strong> 4K Labs, Tarboro, NC</li>
       </ul>
 
       <h3>Information We Collect</h3>
       <ul>
-        <li>Contact info: name, email, phone</li>
-        <li>Usage data: IP, browser, etc.</li>
-        <li>Cookies for functionality</li>
+        <li>Group inquiry form: name, email, phone, requested date, number of people, and any message you provide</li>
+        <li>Usage data: IP address, browser type, device info, referring page, and pages visited</li>
+        <li>Cookies for site functionality</li>
       </ul>
 
       <h3>Use of Data</h3>
@@ -90,8 +96,16 @@ const Terms = ({ section }) => {
       <h3>Cookies</h3>
       <p>We use both session and persistent cookies. You can disable them in your browser settings.</p>
 
-      <h3>Data Sharing</h3>
-      <p>We do not sell or rent data. Data is only shared with trusted services or as required by law.</p>
+      <h3>Data Sharing &amp; Third-Party Services</h3>
+      <p>
+        We do not sell or rent your personal data. We share data only with the third-party services listed below, which help operate the Service, and only as required by law:
+      </p>
+      <ul>
+        <li><strong>Web3Forms</strong> — processes submissions from the group inquiry form and forwards them to us by email (<a href="https://web3forms.com/legal" target="_blank" rel="noopener noreferrer">privacy policy</a>).</li>
+        <li><strong>Google (YouTube)</strong> — the hero section embeds a YouTube video; when it loads, Google may receive your IP address and device info (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy</a>).</li>
+        <li><strong>Google (Maps)</strong> — the Contact section embeds a Google Maps view; when it loads, Google may receive your IP address and device info (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy</a>).</li>
+        <li><strong>Hostinger</strong> — hosts the website; standard web-server logs (IP, user-agent, request time) are kept by the hosting provider.</li>
+      </ul>
 
       <h3>Data Retention</h3>
       <p>We keep your data only as long as necessary for operations or legal reasons.</p>
