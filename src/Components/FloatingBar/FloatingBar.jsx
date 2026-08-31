@@ -9,11 +9,11 @@ const daysOfWeek = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat']
 const hoursByDay = {
   Mon: 'Closed',
   Tue: 'Closed',
-  Wed: '11AM - 9PM',
-  Thu: '11AM - 9PM',
-  Fri: '11AM - 10PM',
-  Sat: '11AM - 10PM',
-  Sun: '11AM - 8PM'
+  Wed: 'Closed',
+  Thu: 'Closed',
+  Fri: '4PM - 9PM',
+  Sat: '11AM - 9PM',
+  Sun: '12PM - 8PM'
 }
 
 export default function FloatingBar() {

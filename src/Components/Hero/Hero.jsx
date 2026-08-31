@@ -38,7 +38,7 @@ const Hero = () => {
       </div>
 
       <p className="hero-tagline">
-        New Summer Hours!!
+        Fall Into Fun!
       </p>
     </div>
   </div>
